@@ -56,6 +56,19 @@ fieldset {
   align-items: center;
 }
 
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
 select,
 input[type="date"],
 input[type="text"],
@@ -101,4 +114,12 @@ footer {
   text-align: center;
   padding: 1rem;
   margin-top: 15px;
+}
+
+@media screen and (min-width: 650px) {
+  .checkbox-group {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem 1rem;
+  }
 }
