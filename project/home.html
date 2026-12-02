@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="description" content="Learn the basics of DJing and start mixing at your own pace. " />
+    <meta name="author" content="Juan David Zambrano Rengifo" />
+
+    <title>DJ From Scratch | WDD 131</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Syne:wght@400..800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/home.css" />
+    <script src="scripts/home.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <img src="images/logo-dj-from-scratch.webp" alt="DJ From Scratch Logo" />
+
+        <button id="menu-button" type="button" aria-label="Open Navigation Menu"></button>
+        <nav class="navigation" id="navigation">
+            <a href="./home.html">Home</a>
+            <a href="./tutorials.html">Tutorials</a>
+            <a href="./contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="hero-subtitle">
+                    YOUR FIRST MIX<br />
+                    STARTS HERE
+                </p>
+                <h1>
+                    MASTER<br />
+                    YOUR OWN<br />
+                    SOUND.
+                </h1>
+                <p class="hero-description">
+                    Learn the basics of DJing and start mixing at your own pace.
+                </p>
+                <a href="./contact.html" class="button">
+                    START LEARNING →
+                </a>
+            </div>
+            <div class="hero-image">
+                <img src="images/dj-hero-image.webp" alt="DJ controller and DJ equipment" />
+            </div>
+        </section>
+        <section class="essentials" id="essentials">
+            <h2 class="section-heading">01 / THE ESSENTIALS</h2>
+
+            <div class="section-content">
+                <h3>MORE THAN JUST<br />HITTING PLAY.</h3>
+                <p class="section-description">
+                    Being a DJ is about selecting music, connecting tracks and creating
+                    an experience for your audience.
+                </p>
+                <div class="essential-list">
+                    <article class="essential-card">
+                        <span class="essential-number">01</span>
+                        <div class="essential-info">
+                            <h4>RHYTHM AND BPM</h4>
+                            <p>Learn to recognize the beat and tempo.</p>
+                        </div>
+                    </article>
+
+                    <article class="essential-card">
+                        <span class="essential-number">02</span>
+                        <div class="essential-info">
+                            <h4>MIXES</h4>
+                            <p>Blend two songs with smooth transitions.</p>
+                        </div>
+                    </article>
+
+                    <article class="essential-card">
+                        <span class="essential-number">03</span>
+                        <div class="essential-info">
+                            <h4>EQUALIZATION</h4>
+                            <p>Balance bass, mids and treble.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="equipment" id="equipment">
+            <h2 class="section-heading">02 / YOUR EQUIPMENT</h2>
+            <div class="section-content">
+                <h3>THE BASICS TO<br />GET STARTED.</h3>
+
+                <div class="equipment-grid">
+                    <article class="equipment-card">
+                        <img src="images/dj-software-image.webp" alt="DJ software interface" />
+                        <div class="equipment-info">
+                            <h4>SOFTWARE</h4>
+                            <p>Your digital booth.</p>
+                            <ul>
+                                <li>Rekordbox</li>
+                                <li>Serato DJ Lite</li>
+                                <li>VirtualDJ</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="equipment-card">
+                        <img src="images/controller-with-headphones.webp" alt="DJ hardware equipment" />
+                        <div class="equipment-info">
+                            <h4>HARDWARE</h4>
+                            <p>Your tools.</p>
+                            <ul>
+                                <li>Computer</li>
+                                <li>DJ Controller</li>
+                                <li>Headphones</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="tutorials" id="tutorials">
+            <h3>
+                LESS WAITING.<br />
+                MORE MIXING.
+            </h3>
+            <a href="./tutorials.html" class="button"> WATCH TUTORIALS <span>→</span> </a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>DJ FROM SCRATCH</h2>
+            </div>
+
+            <nav class="footer-nav">
+                <a href="./home.html">Home</a>
+                <span class="dot">•</span>
+                <a href="./tutorials.html">Tutorials</a>
+                <span class="dot">•</span>
+                <a href="./contact.html">Contact Us</a>
+            </nav>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentyear"></span> Juan David Zambrano Rengifo <span class="dot">•</span> Colombia
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
