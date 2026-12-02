@@ -36,7 +36,6 @@ header {
 .header img {
   display: block;
   width: 170px;
-  max-width: 100%;
   height: auto;
 }
 
@@ -85,10 +84,8 @@ header {
 
 .navigation a {
   padding: 8px 12px;
-
   color: var(--text-color);
   text-decoration: none;
-
   border-radius: 4px;
   transition: background-color 0.2s ease;
 }
@@ -115,7 +112,7 @@ main {
   width: 80%;
   margin: 20px auto;
   padding: 12px 24px;
-  background-color: var(--details-color);
+  background-color: transparent;
   font-size: 16px;
   font-weight: 700;
   text-align: center;
@@ -132,13 +129,19 @@ main {
 
 .hero .hero-image img {
   width: 95%;
+  max-width: 100%;
+  height: auto; 
+  max-height: 300px;
+  object-fit: cover;
   margin: 0 auto;
+  aspect-ratio: 3 / 2;
   display: block;
 }
 
 .hero .hero-content a:hover {
   font-weight: 800;
   font-size: 1rem;
+  background-color: var(--details-color);
   transform: translateY(-2px);
 }
 
@@ -233,7 +236,7 @@ h3 {
   align-items: center;
   gap: 24px;
   padding: 12px;
-  border: 1px solid #777;
+  border: 1px solid #fff;
   border-radius: 6px;
   min-width: 0;
 }
@@ -243,7 +246,7 @@ h3 {
   width: 48%;
   aspect-ratio: 2 / 1;
   object-fit: cover;
-  border: 1px solid #777;
+  border: 1px solid #fff;
 }
 
 .equipment-info h4 {
@@ -277,7 +280,7 @@ h3 {
 .tutorials a {
   color: var(--text-color);
   padding: 12px 24px;
-  background-color: var(--details-color);
+  background-color: transparent;
   font-weight: 700;
   text-align: center;
   text-decoration: none;
@@ -292,6 +295,7 @@ h3 {
 
 .tutorials a:hover {
   font-weight: 800;
+  background-color: var(--details-color);
   font-size: 1rem;
   transform: translateY(-2px);
 }
@@ -301,11 +305,7 @@ h3 {
 }
 
 .site-footer {
-  background-color: var(--bg-color);
   padding: 40px 20px 24px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  /* Brillo superior tenue usando el color de acento */
-  box-shadow: 0 -4px 20px rgba(255, 0, 85, 0.15); 
 }
 
 .footer-container {
@@ -320,7 +320,6 @@ h3 {
 .footer-brand h2 {
   font-size: 1.25rem;
   letter-spacing: 4px;
-  color: #ffffff;
   margin: 0;
   text-transform: uppercase;
 }
@@ -331,7 +330,7 @@ h3 {
 }
 
 .footer-nav a {
-  color: var(--text-muted);
+  color: var(--text-color);
   text-decoration: none;
   font-size: 0.9rem;
   transition: color 0.2s ease;
@@ -349,19 +348,12 @@ h3 {
   text-align: center;
 }
 
-.footer-bottom p {
-  color: var(--text-muted);
-  font-size: 0.85rem;
-  margin: 0;
-  letter-spacing: 0.5px;
-}
-
 .footer-bottom .dot, .footer-nav .dot {
   color: var(--details-color);
   margin: 0 6px;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 700px) {
   #menu-button {
     display: none;
   }
