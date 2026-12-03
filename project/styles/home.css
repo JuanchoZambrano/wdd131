@@ -1,7 +1,9 @@
 :root {
   --background-color: #000;
   --text-color: #f5f5f5;
+  --secondary-text-color: #aaa;
   --details-color: #e60039;
+  --hover-color: #B60000;
   --title-font: "Syne", sans-serif;
   --text-font: "Inter", sans-serif;
 }
@@ -92,7 +94,7 @@ header {
 
 .navigation a:hover,
 .navigation a.active {
-  background-color: var(--details-color);
+  background-color: #B60000;
   color: var(--text-color);
 }
 
@@ -130,7 +132,7 @@ main {
 .hero .hero-image img {
   width: 95%;
   max-width: 100%;
-  height: auto; 
+  height: auto;
   max-height: 300px;
   object-fit: cover;
   margin: 0 auto;
@@ -141,7 +143,7 @@ main {
 .hero .hero-content a:hover {
   font-weight: 800;
   font-size: 1rem;
-  background-color: var(--details-color);
+  background-color: var(--hover-color);
   transform: translateY(-2px);
 }
 
@@ -264,7 +266,7 @@ h3 {
 .equipment-info ul {
   margin-left: 15px;
   font-size: 0.8rem;
-  color: #aaa;
+  color: var(--secondary-text-color);
 }
 
 .tutorials {
@@ -295,7 +297,7 @@ h3 {
 
 .tutorials a:hover {
   font-weight: 800;
-  background-color: var(--details-color);
+  background-color: var(--hover-color);
   font-size: 1rem;
   transform: translateY(-2px);
 }
@@ -337,7 +339,7 @@ h3 {
 }
 
 .footer-nav a:hover {
-  color: var(--details-color);
+  color: var(--hover-color);
 }
 
 .footer-bottom {
@@ -348,12 +350,18 @@ h3 {
   text-align: center;
 }
 
-.footer-bottom .dot, .footer-nav .dot {
+.footer-bottom .dot,
+.footer-nav .dot {
   color: var(--details-color);
   margin: 0 6px;
 }
 
 @media screen and (min-width: 700px) {
+  main {
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+
   #menu-button {
     display: none;
   }
@@ -368,5 +376,32 @@ h3 {
     grid-column: auto;
     width: auto;
     margin-top: 0;
+  }
+
+  .hero {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero .hero-content a {
+    width: 50%;
+    margin-top: 35px;
+  }
+
+  .equipment-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+  }
+
+  .equipment-info h4 {
+    font-size: 2.8vh;
+  }
+
+  .equipment-info p {
+    font-size: 1.3rem;
+  }
+
+  .equipment-info ul {
+    font-size: 1.1rem;
   }
 }
