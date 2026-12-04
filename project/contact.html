@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Get in touch with DJ From Scratch to get more information about private classes.">
+    <meta name="author" content="Juan David Zambrano Rengifo">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Syne:wght@400..800&display=swap"
+        rel="stylesheet">
+
+    <title>Contact Us | DJ From Scratch</title>
+    <link rel="stylesheet" href="styles/contact.css">
+    <script src="scripts/contact.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <img src="images/logo-dj-from-scratch.webp" alt="DJ From Scratch Logo" width="170" height="50" loading="lazy">
+
+        <button id="menu-button" type="button" aria-label="Open Navigation Menu"></button>
+        <nav class="navigation" id="navigation">
+            <a href="./home.html">Home</a>
+            <a href="./tutorials.html">Tutorials</a>
+            <a href="./contact.html" class="active">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-section" id="contact-us">
+            <div class="contact-content">
+                <div class="contact-info">
+
+                    <h1>LET'S<br>CONNECT.</h1>
+
+                    <div class="contact-divider"></div>
+                    <p>
+                        Have questions about
+                        getting started?
+                    </p>
+
+                    <p>Write to us.</p>
+
+                    <div class="contact-image">
+                        <img src="./images/second.webp" width="500" height="300" alt="DJ controller jog wheel and mixer knobs" loading="lazy">
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" action="#" method="post">
+                        <div class="form-group">
+                            <label for="name">NAME</label>
+                            <input type="text" id="name" name="name" autocomplete="name" placeholder="Juan David" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">EMAIL ADDRESS</label>
+                            <input type="email" id="email" name="email" autocomplete="email" placeholder="juan@site.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone-number">PHONE NUMBER</label>
+                            <input type="tel" id="phone-number" name="phone-number" autocomplete="tel" placeholder="+57 123 456 7890" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">MESSAGE</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            SEND MESSAGE ->
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>DJ FROM SCRATCH</h2>
+            </div>
+
+            <nav class="footer-nav">
+                <a href="./home.html">Home</a>
+                <span class="dot">•</span>
+                <a href="./tutorials.html">Tutorials</a>
+                <span class="dot">•</span>
+                <a href="./contact.html">Contact Us</a>
+            </nav>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentyear"></span> Juan David Zambrano Rengifo <span class="dot">•</span> Colombia
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
