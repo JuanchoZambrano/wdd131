@@ -255,8 +255,10 @@ main {
 }
 
 .footer-brand h2 {
+  font-family: var(--title-font);
   font-size: 1.25rem;
   letter-spacing: 4px;
+  font-weight: 800;
   margin: 0;
   text-transform: uppercase;
 }
