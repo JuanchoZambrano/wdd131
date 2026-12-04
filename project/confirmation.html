@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmation | WDD 131</title>
+    <meta name="description" content="Confirmation page for submitted information from users.">
+    <meta name="author" content="Juan David Zambrano Rengifo">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Syne:wght@400..800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/confirmation.css">
+    <script src="scripts/confirmation.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <img src="images/logo-dj-from-scratch.webp" alt="DJ From Scratch Logo" width="170" height="50" loading="lazy">
+
+        <button id="menu-button" type="button" aria-label="Open Navigation Menu"></button>
+        <nav class="navigation" id="navigation">
+            <a href="./home.html">Home</a>
+            <a href="./tutorials.html">Tutorials</a>
+            <a href="./contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Information received successfully</h1>
+        <div class="confirmation-box">
+            <h2>Thank you for your interest in learning with us!</h2>
+            <p>Your data confirmation: </p>
+            <div class="user-information"></div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>DJ FROM SCRATCH</h2>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentyear"></span> Juan David Zambrano Rengifo <span class="dot">•</span> Colombia
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
