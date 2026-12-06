@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="description"
+        content="Find tutorials to learn the basics of DJing and the most important rules you must know." />
+    <meta name="author" content="Juan David Zambrano Rengifo" />
+
+    <title>Tutorials | WDD 131</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Syne:wght@400..800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/tutorials.css" />
+    <script src="scripts/tutorials.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <img src="images/logo-dj-from-scratch.webp" alt="DJ From Scratch Logo" width="170" height="50" loading="lazy">
+
+        <button id="menu-button" type="button" aria-label="Open Navigation Menu"></button>
+        <nav class="navigation" id="navigation">
+            <a href="./home.html">Home</a>
+            <a href="./tutorials.html" class="active">Tutorials</a>
+            <a href="./contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    YOUR FIRST MIX<br />
+                    STARTS HERE
+                </h1>
+                <p class="hero-subtitle">
+                    Learn step by step, at your own peace.
+                </p>
+            </div>
+            <div class="hero-image">
+                <img src="images/dj-tools-for-tutorials.jpeg" alt="DJ controller, headphones, laptop, and studio speakers setup for DJ tutorials" width="1376" height="768"
+                    loading="lazy" />
+            </div>
+        </section>
+
+        <section class="tutorials" id="tutorials">
+            <div class="tutorial-container">
+                <button class="tutorial-header" aria-expanded="false">
+                    <span class="number">01</span>
+                    <span class="tutorial-title">Know Your Equipment</span>
+                    <span class="tutorial-icon">+</span>
+                </button>
+
+                <div class="tutorial-content">
+                    <div class="tutorial-content-inner">
+                        <p>
+                            Learn about your DJ controller, headphones,
+                            mixer and the basic controls used to mix music.
+                        </p>
+
+                        <p class="exercise">
+                            Exercise: Identify the main controls on your DJ equipment.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tutorial-container">
+                <button class="tutorial-header" aria-expanded="false">
+                    <span class="number">02</span>
+                    <span class="tutorial-title">Understand the Rhythm and BPM</span>
+                    <span class="tutorial-icon">+</span>
+                </button>
+
+                <div class="tutorial-content">
+                    <div class="tutorial-content-inner">
+                        <p>
+                            Discover what BPM means and how to recognize
+                            the rhythm and tempo of different songs.
+                        </p>
+
+                        <p class="exercise">
+                            Exercise: Find two songs with similar BPM.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tutorial-container">
+                <button class="tutorial-header" aria-expanded="false">
+                    <span class="number">03</span>
+                    <span class="tutorial-title">Make Your First Transition</span>
+                    <span class="tutorial-icon">+</span>
+                </button>
+
+                <div class="tutorial-content">
+                    <div class="tutorial-content-inner">
+                        <p>
+                            Learn how to connect two tracks smoothly
+                            using beatmatching and basic timing techniques.
+                        </p>
+
+                        <p class="exercise">
+                            Exercise: Practice transitioning between two songs.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tutorial-container">
+                <button class="tutorial-header" aria-expanded="false">
+                    <span class="number">04</span>
+                    <span class="tutorial-title">Learn to Equalize</span>
+                    <span class="tutorial-icon">+</span>
+                </button>
+
+                <div class="tutorial-content">
+                    <div class="tutorial-content-inner">
+                        <p>
+                            Understand how to control bass, mids and highs
+                            to create cleaner and more balanced mixes.
+                        </p>
+
+                        <p class="exercise">
+                            Exercise: Experiment with the EQ knobs while mixing.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="tutorial-description">
+                Each section expands to show a brief explanation and a practical exercise.
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>DJ FROM SCRATCH</h2>
+            </div>
+
+            <nav class="footer-nav">
+                <a href="./home.html">Home</a>
+                <span class="dot">•</span>
+                <a href="./tutorials.html">Tutorials</a>
+                <span class="dot">•</span>
+                <a href="./contact.html">Contact Us</a>
+            </nav>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentyear"></span> Juan David Zambrano Rengifo <span class="dot">•</span>
+                    Colombia
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
